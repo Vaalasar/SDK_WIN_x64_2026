@@ -1,0 +1,26 @@
+* text=auto
+
+*.sln text eol=crlf
+*.vcxproj text eol=crlf
+*.vcxproj.filters text eol=crlf
+*.props text eol=crlf
+*.targets text eol=crlf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.rc text eol=crlf
+*.def text eol=crlf
+*.url text eol=crlf
+
+binaries/** binary
+*.askp binary
+*.dll binary
+*.ico binary
+*.layout binary
+*.lib binary
+*.pdb binary
+*.pdf binary
+*.png binary
+*.skp binary
+
+documentation/** linguist-generated=true
+samples/common/ThirdParty/** linguist-vendored=true
